@@ -23,6 +23,9 @@ coverage/
 *.p12
 *.pfx
 
+# Personal study material (local only — never published)
+interview-prep/
+
 # Local tooling and caches
 .vercel/
 .tools/
