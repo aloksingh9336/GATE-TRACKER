@@ -109,6 +109,10 @@ npm run build     # produces frontend/dist
 npm start         # serves the API (serve dist with your static host / reverse proxy)
 ```
 
+## Live deployment
+
+Production: **https://tracker-teal-ten-27.vercel.app**
+
 ## Deploying to Vercel
 
 The repo includes a serverless wrapper (`api/index.mjs`) and `vercel.json`, so the Express API and React frontend deploy together.
