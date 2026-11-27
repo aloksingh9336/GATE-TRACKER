@@ -113,6 +113,18 @@ npm start         # serves the API (serve dist with your static host / reverse p
 
 Production: **https://tracker-teal-ten-27.vercel.app**
 
+## Install it on your desktop
+
+The site is a PWA, so you can open it in its own window like a native app:
+
+- **Chrome / Edge:** open the site, then click the **Install app** icon in the address bar (or menu → **Cast, save and share → Install page as app**).
+- **Windows shortcut without installing:** create a desktop shortcut to
+  `msedge.exe --app=https://tracker-teal-ten-27.vercel.app` (or `chrome.exe --app=...`).
+- **Android:** browser menu → **Add to Home screen**.
+- **iPhone/iPad:** Safari share button → **Add to Home Screen**.
+
+The app shell is cached for offline opening; API data is never cached, so records always come live from the database.
+
 ## Deploying to Vercel
 
 The repo includes a serverless wrapper (`api/index.mjs`) and `vercel.json`, so the Express API and React frontend deploy together.
