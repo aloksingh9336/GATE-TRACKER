@@ -1,0 +1,17 @@
+{
+  "name": "gate-cse-2027-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal preparation and progress tracker for GATE CSE 2027",
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -k \"npm:dev:backend\" \"npm:dev:frontend\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "start": "npm --prefix backend start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
