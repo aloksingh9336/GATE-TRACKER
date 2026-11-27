@@ -24,6 +24,7 @@ coverage/
 *.pfx
 
 # Local tooling and caches
+.vercel/
 .tools/
 .cache/
 *.log
@@ -37,3 +38,5 @@ yarn-error.log*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+.vercel
