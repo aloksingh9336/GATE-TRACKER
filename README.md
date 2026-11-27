@@ -109,6 +109,27 @@ npm run build     # produces frontend/dist
 npm start         # serves the API (serve dist with your static host / reverse proxy)
 ```
 
+## Deploying to Vercel
+
+The repo includes a serverless wrapper (`api/index.mjs`) and `vercel.json`, so the Express API and React frontend deploy together.
+
+1. Push the repo to GitHub (already done).
+2. In Vercel → **Add New → Project**, import `https://github.com/aloksingh9336/GATE-TRACKER.git`.
+3. Vercel will detect `vercel.json`; accept the defaults (no extra build settings needed).
+4. Add these **Environment Variables** for the Production environment:
+   - `MONGODB_URI` — a MongoDB Atlas connection string (local `mongodb://127.0.0.1` will not work from Vercel).
+   - `JWT_SECRET` — a long random string.
+   - `JWT_EXPIRES_IN` — optional, default `30d`.
+   - `CLIENT_URL` — your Vercel domain, e.g. `https://gate-tracker.vercel.app`.
+   - Leave `VITE_API_URL` unset so the frontend calls `/api` on the same origin.
+5. Deploy. Your live URL is the Vercel project domain.
+
+Notes:
+- The API and frontend share one origin, so no CORS configuration is needed in production.
+- Register a new account on the deployed site; the GATE CSE syllabus is seeded automatically.
+- If you change `JWT_SECRET`, users must sign in again.
+- Database connections are cached between warm serverless invocations.
+
 ## Testing
 
 ```bash
