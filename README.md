@@ -85,7 +85,9 @@ CLIENT_URL=http://localhost:5173
 PORT=5000
 ```
 
-The backend reads `.env` from `backend/` first (dotenv), so you can also place the file at `backend/.env`. The frontend reads `VITE_API_URL` from `frontend/.env`; leave it unset in development to use Vite's `/api` proxy to `http://localhost:5000`.
+The backend loads `.env` from `backend/` and the repository root; either location works. The frontend reads `VITE_API_URL` from `frontend/.env`; leave it unset in development to use Vite's `/api` proxy to `http://localhost:5000`.
+
+> `.env` files (including `.env.local`, `backend/.env`, `frontend/.env`) are gitignored and are never committed. Only `.env.example` is tracked, and it contains no secrets.
 
 > The default exam date is **14 Feb 2027**. Confirm the official GATE 2027 CSE date and change it in **Settings → Profile & exam** when the date is announced.
 
