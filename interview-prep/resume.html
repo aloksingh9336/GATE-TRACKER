@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Alok Singh — Interview Resume</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color:#1e293b; font-size:10.5px; line-height:1.45; margin:0; }
+  header { border-bottom:2px solid #4f46e5; padding-bottom:8px; margin-bottom:10px; }
+  h1 { font-size:24px; margin:0 0 2px; letter-spacing:.5px; color:#0f172a; }
+  .tag { color:#4f46e5; font-weight:600; font-size:11px; }
+  .contact { margin-top:5px; font-size:9.5px; color:#475569; }
+  .contact a { color:#4f46e5; text-decoration:none; }
+  h2 { font-size:11.5px; text-transform:uppercase; letter-spacing:.08em; color:#4f46e5; margin:12px 0 5px; border-bottom:1px solid #e2e8f0; padding-bottom:3px; }
+  p { margin:4px 0; }
+  .edu-row, .proj-head { display:flex; justify-content:space-between; gap:10px; align-items:baseline; }
+  .edu-row strong, .proj-head strong { color:#0f172a; }
+  .muted { color:#64748b; font-size:9.5px; }
+  ul { margin:4px 0 0 15px; padding:0; }
+  li { margin:2px 0; }
+  .skills { columns:2; column-gap:24px; }
+  .skill-line { break-inside:avoid; margin:3px 0; }
+  .pill { display:inline-block; background:#eef2ff; color:#4338ca; border-radius:9px; padding:2px 7px; margin:2px 3px 2px 0; font-size:9px; }
+  .note { background:#fffbeb; border-left:3px solid #f59e0b; padding:5px 8px; font-size:9px; color:#92400e; margin-top:8px; }
+  footer { margin-top:12px; border-top:1px solid #e2e8f0; padding-top:5px; font-size:8.5px; color:#94a3b8; text-align:center; }
+</style>
+</head>
+<body>
+<header>
+  <h1>ALOK SINGH</h1>
+  <div class="tag">Final-year B.Tech IT student · GATE CSE 2027 aspirant · Target: M.Tech at IIT / top NIT</div>
+  <div class="contact">
+    📧 aloksingh956575@gmail.com &nbsp;•&nbsp; 📱 [Your phone] &nbsp;•&nbsp; 📍 [City, India] &nbsp;•&nbsp;
+    <a href="https://github.com/aloksingh9336">GitHub</a> &nbsp;•&nbsp;
+    <a href="https://tracker-teal-ten-27.vercel.app">Live project</a>
+  </div>
+</header>
+
+<h2>🎯 Objective</h2>
+<p>Final-year B.Tech Information Technology student preparing for GATE CSE 2027 with a goal of pursuing M.Tech at an IIT or top NIT. Strong interest in building complete, data-driven software products — not just demos — and in applying computer science fundamentals to real problems.</p>
+
+<h2>🎓 Education</h2>
+<div class="edu-row"><strong>B.Tech, Information Technology</strong><span class="muted">[College Name] · [2023–2027] · CGPA: [X.XX]/10</span></div>
+<div class="edu-row"><strong>Class XII (CBSE / State)</strong><span class="muted">[School] · [Year] · [XX.X]%</span></div>
+<div class="edu-row"><strong>Class X (CBSE / State)</strong><span class="muted">[School] · [Year] · [XX.X]%</span></div>
+
+<h2>💻 Projects</h2>
+<div class="proj-head"><strong>GATE CSE 2027 Tracker — Full-stack preparation platform</strong><span class="muted">React · Node.js · Express · MongoDB · JWT · Vercel</span></div>
+<ul>
+  <li>Built a <strong>production-deployed, multi-user</strong> application with JWT authentication, bcrypt password hashing and per-user data isolation across 8 MongoDB collections.</li>
+  <li>Implemented 11 modules: live dashboard, daily checklist with history, study logs, 12-subject syllabus tracker (317 seeded topics), PYQ tracker, mock tests, error notebook, spaced revision planner, calendar, analytics and settings.</li>
+  <li>Designed <strong>automatic spaced repetition</strong>: completing a topic schedules revisions at +1, +3 and +7 days with rescheduling and completion tracking.</li>
+  <li>Built interactive Recharts analytics with 7/30/90-day and custom filters; all statistics are computed server-side from real records — no hardcoded data.</li>
+  <li>Added JSON backup/restore, CSV export for every collection, daily/weekly reports, duplicate prevention and validation with clear API errors.</li>
+  <li>Made it a PWA (installable on desktop/mobile) and deployed the React frontend + Express serverless API together on Vercel with MongoDB Atlas.</li>
+  <li>Wrote <strong>13 end-to-end API integration tests</strong> using Supertest and MongoDB Memory Server covering auth, CRUD, validation and computed statistics.</li>
+  <li><strong>Live:</strong> https://tracker-teal-ten-27.vercel.app &nbsp;·&nbsp; <strong>Code:</strong> github.com/aloksingh9336/GATE-TRACKER</li>
+</ul>
+
+<h2>🛠️ Technical skills</h2>
+<div class="skills">
+  <div class="skill-line"><strong>Frontend:</strong> React 18, Vite, Tailwind CSS, React Router, Axios, Recharts, Lucide React, Day.js</div>
+  <div class="skill-line"><strong>Backend:</strong> Node.js, Express.js, REST APIs, JWT, bcrypt, middleware design</div>
+  <div class="skill-line"><strong>Database:</strong> MongoDB, Mongoose, schema design, indexes, aggregation</div>
+  <div class="skill-line"><strong>Testing:</strong> Node test runner, Supertest, MongoDB Memory Server</div>
+  <div class="skill-line"><strong>Deployment:</strong> Vercel serverless, MongoDB Atlas, Git/GitHub, PWA</div>
+  <div class="skill-line"><strong>Core CS:</strong> Data structures, algorithms, DBMS, OS, computer networks, TOC, digital logic</div>
+</div>
+
+<h2>🏆 Achievements &amp; extras</h2>
+<ul>
+  <li>Prepared a complete GATE CSE syllabus catalog covering 12 subjects and 317 topic/subtopic entries.</li>
+  <li>Maintained a daily study system with streak tracking, consistency metrics and weekly targets.</li>
+  <li>[Add your GATE mock score / rank / competition result here — only if true.]</li>
+  <li>[Add any hackathon, internship or certificate here.]</li>
+</ul>
+
+<div class="note">✏️ Before using: replace every [bracketed placeholder] with your real details. Do not include anything you cannot explain in an interview.</div>
+
+<footer>Built with React + Node + MongoDB · Resume generated from the GATE CSE 2027 Tracker project portfolio</footer>
+</body>
+</html>
