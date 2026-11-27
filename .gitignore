@@ -1,8 +1,39 @@
+# Dependencies
 node_modules/
+.pnp/
+.pnp.js
+
+# Build output
 dist/
+build/
+coverage/
+
+# Environment / secrets (all variants, at any folder level)
 .env
 .env.*
 !.env.example
+.env.local
+.env.*.local
+
+# Local databases / credentials
+*.sqlite
+*.db
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local tooling and caches
 .tools/
+.cache/
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor / OS files
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
+desktop.ini
