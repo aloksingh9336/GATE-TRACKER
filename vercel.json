@@ -1,12 +1,10 @@
 {
-  "version": 2,
-  "builds": [
-    { "src": "api/index.mjs", "use": "@vercel/node" },
-    { "src": "frontend/package.json", "use": "@vercel/static-build", "config": { "distDir": "dist" } }
-  ],
-  "routes": [
-    { "src": "/api/(.*)", "dest": "api/index.mjs" },
-    { "src": "/assets/(.*)", "dest": "assets/$1" },
-    { "src": "/(.*)", "dest": "index.html" }
+  "framework": null,
+  "installCommand": "npm install && npm --prefix frontend install",
+  "buildCommand": "npm --prefix frontend run build",
+  "outputDirectory": "frontend/dist",
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index.mjs" },
+    { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
